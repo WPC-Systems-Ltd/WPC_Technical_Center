@@ -33,6 +33,6 @@ trigger: always_on
 
 ## 防錯檢查清單 (Checklist)
 * [ ] **禁用絕對路徑**：全域搜尋專案，確保沒有 `<img src="/img/...` 或 `<img src="/WPC_Technical_Center/img/...` 的硬編碼路徑（Hardcoded paths）。
-* [ ] **大小寫敏感 (Case Sensitivity)**：確保引用路徑的大小寫與實體資料夾完全一致（例如 `Instrumentation` 不可寫作 `instrumentation`），因 Linux 部署環境區分大小寫。
+* [ ] **大小寫敏感 (Case Sensitivity)**：確保引用路徑的大小寫與實體資料夾完全一致（例如實際資料夾是 `img/instrumentation/`，不可寫作 `img/Instrumentation/`），因 Linux 部署環境區分大小寫。
 * [ ] **多語系同步 (i18n Sync)**：當更新了主語系 (`docs/`) 的圖片名稱或格式（如 `.png` 改為 `.webp`），必須同步檢查並更新 `i18n/` 目錄下的對應翻譯檔案。
 * [ ] **分類目錄 Slug (Category Slugs)**：對於含有非英文字元的 `_category_.json`，務必顯式設定英文 `"slug"`（例如 `"slug": "voltage"`），避免 URL Encode 產生的亂碼路徑造成 404。
