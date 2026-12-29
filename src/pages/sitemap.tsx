@@ -56,8 +56,8 @@ const categories: SitemapCategory[] = [
             {
                 heading: translate({ message: '零組件', id: 'sitemap.category.drone.section.parts' }),
                 links: [
-                    { label: translate({ message: '無人機零組件', id: 'sitemap.category.drone.link.drone_parts' }), href: '/docs/drone-parts', icon: <Cpu size={16} /> },
                     { label: translate({ message: '飛行控制器', id: 'sitemap.category.drone.link.flight_controller' }), href: '/docs/drone-parts/flight-controller', icon: <Cpu size={16} /> },
+                    { label: translate({ message: '無線數圖傳模組', id: 'sitemap.category.drone.link.wpc_dl003' }), href: '/docs/drone-parts/rf-datalink/wpc-dl003', icon: <Signal size={16} /> },
                 ],
             },
         ],
