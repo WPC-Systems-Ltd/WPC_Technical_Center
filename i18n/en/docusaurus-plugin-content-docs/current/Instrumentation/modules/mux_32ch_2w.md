@@ -31,9 +31,9 @@ When using, simply connect the +/- terminals of the instrument to COM +/-, and c
 ---
 
 <div style={{textAlign: 'center'}}>
-  <img src="/WPC_Technical_Center/img/Instrumentation/image_p10_00.webp" alt="cPCI 32ch-2W MUX Appearance" width="60%" />
+  <img src={require('@site/static/img/instrumentation/cPCI_32ch-2W_MUX.webp').default} alt="cPCI 32ch-2W MUX Appearance" width="60%" />
 </div>
 
 <div style={{textAlign: 'center'}}>
-  <img src="/WPC_Technical_Center/img/Instrumentation/cPCI_32ch-2W_MUX_Pinout.webp" alt="cPCI 32ch-2W MUX Pinout" width="60%" />
+  <img src={require('@site/static/img/instrumentation/cPCI_32ch-2W_MUX_Pinout.webp').default} alt="cPCI 32ch-2W MUX Pinout" width="60%" />
 </div>

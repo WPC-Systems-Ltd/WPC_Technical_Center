@@ -25,9 +25,9 @@ This module is a 16-channel single-ended +/- 20mA current input I/O card.
 ---
 
 <div style={{textAlign: 'center'}}>
-  <img src="/WPC_Technical_Center/img/Instrumentation/image_p10_00.webp" alt="cPCI 16ch-AI CURR Appearance" width="60%" />
+  <img src={require('@site/static/img/instrumentation/cPCI_16ch-AI.webp').default} alt="cPCI 16ch-AI CURR Appearance" width="60%" />
 </div>
 
 <div style={{textAlign: 'center'}}>
-  <img src="/WPC_Technical_Center/img/Instrumentation/cPCI_16ch-AI_Pinout.webp" alt="cPCI 16ch-AI CURR Pinout" width="60%" />
+  <img src={require('@site/static/img/instrumentation/cPCI_16ch-AI_Pinout.webp').default} alt="cPCI 16ch-AI CURR Pinout" width="60%" />
 </div>

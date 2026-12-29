@@ -278,6 +278,130 @@ nav.menu {
     opacity: 0.5;
 }
 
+/* Navbar fitting: ten links do not fit beside the full title and search box on most
+   laptops, so space is given up in steps. English labels are longer and shrink earlier.
+   Below 997px Docusaurus switches to the hamburger menu. */
+@media (min-width: 997px) {
+
+    .navbar__brand {
+        flex-shrink: 0;
+        white-space: nowrap;
+    }
+
+    .navbar__items:not(.navbar__items--right)>.navbar__link {
+        white-space: nowrap;
+    }
+}
+
+/* Step 1: logo only */
+@media (min-width: 997px) and (max-width: 2000px) {
+    html[lang='en'] .navbar__title {
+        display: none;
+    }
+}
+
+@media (min-width: 997px) and (max-width: 1200px) {
+    .navbar__title {
+        display: none;
+    }
+}
+
+/* Step 2: search and language become icons; search expands over its neighbours on focus */
+@media (min-width: 997px) and (max-width: 1700px) {
+    .navbar [class*='navbarSearchContainer'] {
+        position: relative;
+        width: 3.5rem;
+        height: 2rem;
+    }
+
+    .navbar [class*='navbarSearchContainer'] .navbar__search {
+        position: absolute;
+        right: 0.75rem;
+        top: 0;
+        z-index: 1;
+        margin: 0;
+    }
+
+    /* The search plugin measures the query in a hidden <pre>; grow it leftwards so it
+       cannot widen the page */
+    .navbar [class*='navbarSearchContainer'] pre {
+        left: auto !important;
+        right: 0;
+    }
+
+    .navbar [class*='navbarSearchContainer'] .navbar__search-input:focus {
+        background-color: var(--ifm-background-color);
+        box-shadow: 0 0 0 1px var(--ifm-border-color);
+    }
+
+    .navbar [class*='navbarSearchContainer'] .navbar__search:not(:focus-within) .navbar__search-input {
+        width: 2rem;
+        padding: 0;
+        background-position: center;
+        color: transparent;
+        cursor: pointer;
+    }
+
+    .navbar [class*='navbarSearchContainer'] .navbar__search:not(:focus-within) .navbar__search-input::placeholder {
+        color: transparent;
+    }
+
+    .navbar [class*='searchHintContainer'],
+    .navbar [class*='navbarSearchContainer'] .navbar__search:not(:focus-within) [class*='searchClearButton'] {
+        display: none;
+    }
+
+    .navbar__items--right>.dropdown {
+        display: flex;
+        align-items: center;
+    }
+
+    /* font-size 0 hides the language name but keeps it readable for screen readers */
+    .navbar__items--right>.dropdown>.navbar__link {
+        display: inline-flex;
+        align-items: center;
+        font-size: 0;
+    }
+
+    .navbar__items--right>.dropdown>.navbar__link::after {
+        font-size: 1rem;
+    }
+}
+
+/* Step 3: smaller labels. These ranges must not overlap: the CSS minifier reorders
+   media queries, so a later rule does not reliably win. */
+@media (min-width: 1241px) and (max-width: 1520px) {
+    .navbar {
+        --ifm-navbar-item-padding-horizontal: 0.5rem;
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .navbar__items:not(.navbar__items--right)>.navbar__link {
+        font-size: 0.875rem;
+    }
+}
+
+@media (min-width: 997px) and (max-width: 1240px) {
+    .navbar {
+        --ifm-navbar-item-padding-horizontal: 0.3rem;
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .navbar__items:not(.navbar__items--right)>.navbar__link {
+        font-size: 0.8125rem;
+    }
+}
+
+/* Just above the hamburger breakpoint the English labels may use two lines */
+@media (min-width: 997px) and (max-width: 1080px) {
+    html[lang='en'] .navbar__items:not(.navbar__items--right)>.navbar__link {
+        white-space: normal;
+        line-height: 1.25;
+    }
+}
+
 /* Search Icon Placeholder Styling */
 .navbar-search-btn {
     display: flex;
@@ -412,6 +536,11 @@ article header h1 {
 .markdown h4 code,
 .markdown h5 code,
 .markdown h6 code,
+/* The gradient title uses transparent text, which hid words highlighted after a search */
+article header h1 mark {
+    -webkit-text-fill-color: #1E293B;
+}
+
 article header h1 code {
     -webkit-text-fill-color: var(--ifm-font-color-base) !important;
     color: var(--ifm-font-color-base) !important;
@@ -631,6 +760,21 @@ article header h1 code {
     font-size: 0.95rem;
 }
 
+/* Wrap a wide table in <div className="table-scroll"> so phones scroll the table, not the page */
+.markdown .table-scroll {
+    overflow-x: auto;
+}
+
+/* Wrap a table in <div className="equal-columns"> to give every column the same width */
+.markdown .equal-columns {
+    overflow-x: auto;
+}
+
+.markdown .equal-columns table {
+    table-layout: fixed;
+    min-width: 640px;
+}
+
 /* 7. Enhanced Admonitions (Linear Style) */
 .alert {
     border: 1px solid;
@@ -642,6 +786,11 @@ article header h1 code {
     padding-left: 3.5rem;
     /* Space for icon */
     overflow: hidden;
+}
+
+/* .markdown p adds a bottom margin that left a large gap under the last line */
+.markdown .alert [class^="admonitionContent"] > :last-child {
+    margin-bottom: 0;
 }
 
 /* Icon positioning */
@@ -771,11 +920,23 @@ article header h1 code {
 .theme-doc-card h2 {
     font-weight: 700;
     font-size: 1.15rem;
+    line-height: 1.3;
     color: var(--ifm-font-color-base) !important;
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 0.5rem;
     margin-bottom: 0.5rem;
+}
+
+.theme-doc-card h2 > span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Keep the icon at full size beside long titles, level with the first line */
+.theme-doc-card h2 > svg {
+    flex-shrink: 0;
+    margin-top: 2px;
 }
 
 .theme-doc-card p {

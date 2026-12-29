@@ -1,6 +1,30 @@
 WPC Technical Center Changelog
 ==================================
 
+v0.0.31 Date: 2026/12/29, Developer: Hok
+---------------------------------------------------
+### Changed
+- Removed the extra "Drone Parts" (無人機零組件) level from the sidebar so its pages are listed directly, as in other product sections. The old `/docs/drone-parts` address redirects to Flight Controller.
+
+### Fixed
+- Fixed broken images on all Instrumentation pages (Traditional Chinese and English): the path used `img/Instrumentation/` while the folder is `img/instrumentation/`, which fails on case-sensitive hosting. Images now use `require` syntax so a missing file fails the deploy build.
+- Fixed English Instrumentation module pages showing an unrelated pinout diagram as the module appearance; they now use the same images as the Chinese pages.
+- Fixed navbar links overlapping the logo and language switcher (English) and wrapping one character per line (Traditional Chinese) on laptop-width screens.
+- Fixed category page cards: the icon no longer shrinks or disappears beside long titles, and long titles wrap instead of being cut off.
+- Fixed page titles becoming unreadable yellow blocks after opening a search result.
+- Fixed the EDriveSRV maximum output power on the English Motion Getting Started page (400W, was "400400W").
+- Fixed the oversized gap at the bottom of admonition boxes (note, tip, warning, danger) on all pages.
+- Fixed English "1ch Programmable Gain Amplifier" page: corrected D3–D0 gain bit order, input (differential) and output (single-ended) types, and restored the warning not to connect D0–D3 to 24V.
+
+v0.0.30 Date: 2026/12/21, Developer: Hok
+---------------------------------------------------
+### Added
+- Added "RF Datalink Module" (無線數圖傳模組) WPC-DL003 documentation, converted from the engineering tutorial deck (R2, 2026/12/28):
+  - Module overview, connector pinouts (power, Ethernet, UART, USB Camera) with 5G antenna power-on warning, link architecture, RTSP video streaming with QGC example, Ethernet to JST GH 4P adapter cable wiring, and Windows network settings.
+  - Traditional Chinese (`docs/Drone Parts/WPC-DL003.md`) and English (`i18n/en/docusaurus-plugin-content-docs/current/Drone Parts/WPC-DL003.md`).
+  - Images in WebP format under `static/img/drone-parts/wpc-dl003/` with a uniform label size; English pages use translated images in `wpc-dl003/en/`.
+- Added "RF Datalink Module" (無線數圖傳模組) link to Sitemap page with English translation.
+
 v0.0.29 Date: 2026/11/16, Developer: Hok
 ---------------------------------------------------
 ### Changed

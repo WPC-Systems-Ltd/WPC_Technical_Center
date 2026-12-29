@@ -23,7 +23,7 @@ function CardContainer({ href, children }: { href: string, children: React.React
 function CardLayout({ href, icon, title, description }: { href: string, icon: React.ReactNode, title: string, description?: string }) {
     return (
         <CardContainer href={href}>
-            <h2 className="text--truncate" title={title}>
+            <h2 title={title}>
                 {icon} <span>{title}</span>
             </h2>
             {description && (

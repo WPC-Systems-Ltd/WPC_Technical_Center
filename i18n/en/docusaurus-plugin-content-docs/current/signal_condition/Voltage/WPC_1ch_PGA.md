@@ -6,7 +6,7 @@ keywords: [1ch Programmable Gain Amplifier, signal conditioner, signal isolation
 ---
 # 1ch Programmable Gain Amplifier
 
-The WPC 1ch Programmable Gain Amplifier (PGA) is a signal amplification front-end module with programmable gain capabilities. This product is designed for application scenarios requiring dynamic adjustment of amplification factors, effectively handling input signals of different amplitudes and converting them into high-quality differential output signals.
+The WPC 1ch Programmable Gain Amplifier (PGA) is a signal amplification front-end module with programmable gain capabilities. This product is designed for application scenarios requiring dynamic adjustment of amplification factors, effectively handling input signals of different amplitudes and converting them into high-quality single-ended output signals.
 
 ### Key Features
 *   **Programmable Gain Control**: Supports a wide gain range from 0.125 to 128, switched precisely via 4-bit (D3~D0) digital signals.
@@ -27,8 +27,8 @@ The WPC 1ch PGA provides high-precision and flexible signal amplification. Its m
 
 *   **Power Input**: 24 VDC
 *   **Programmable Gain**: 0.125 to 128 (controlled via D3~D0)
-*   **Input Voltage Range**: ±10 V (Single-ended)
-*   **Output Voltage Range**: ±10 V (Differential)
+*   **Input Voltage Range**: ±10 V (Differential)
+*   **Output Voltage Range**: ±10 V (Single-ended)
 *   **Bandwidth**: 9 KHz
 *   **Common-Mode Rejection Ratio (CMRR)**: > 140 dB
 *   **Isolation Design**: Channel-to-GND isolation
@@ -46,20 +46,20 @@ Below are the detailed pinout and power configuration instructions for the WPC 1
 
 | Pin Number | Name          | Function Description           |
 | :--------- | :------------ | :----------------------------- |
-| 1          | Input+        | Signal Input (Pos.)            |
-| 2          | Input-        | Signal Input (Neg.)            |
-| 3          | D3            | Gain control bit 0             |
-| 4          | D2            | Gain control bit 1             |
-| 5          | D1            | Gain control bit 2             |
-| 6          | D0            | Gain control bit 3             |
+| 1          | Input+        | Differential Signal Input (Pos.) |
+| 2          | Input-        | Differential Signal Input (Neg.) |
+| 3          | D3            | Gain control bit 3             |
+| 4          | D2            | Gain control bit 2             |
+| 5          | D1            | Gain control bit 1             |
+| 6          | D0            | Gain control bit 0             |
 | 7          | GND           | Digital/Signal Ground          |
-| 8          | Output        | Signal Output                  |
+| 8          | Output        | Single-ended Signal Output     |
 | VR         | Offset Tuning | Zero-point offset adjustment resistor |
 | 24V+       | 24V           | Positive Power Input           |
 | 24V-       | 0V            | Negative Power Input           |
 
-:::note
-Gain control inputs (D3~D0) support 3.3V / 5V logic levels.
+:::warning
+D0~D3 support 3.3V / 5V logic levels only. Never connect them to 24V, as this will damage the module.
 :::
 
 ### Gain Control Table

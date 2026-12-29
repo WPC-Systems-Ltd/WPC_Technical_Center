@@ -25,11 +25,11 @@ cPCI 32ch-DO 是一張具備 32 通道輸出的 24V 工業隔離數位 I/O 卡�
 ---
 
 <div style={{textAlign: 'center'}}>
-  <img src="/WPC_Technical_Center/img/Instrumentation/cPCI_32ch_DO.webp" alt="cPCI 32ch-DO Appearance" width="60%" />
+  <img src={require('@site/static/img/instrumentation/cPCI_32ch_DO.webp').default} alt="cPCI 32ch-DO Appearance" width="60%" />
 </div>
 
 <div style={{textAlign: 'center'}}>
-  <img src="/WPC_Technical_Center/img/Instrumentation/cPCI_32ch-DO_Pinout.webp" alt="cPCI 32ch-DO Pinout" width="60%" />
+  <img src={require('@site/static/img/instrumentation/cPCI_32ch-DO_Pinout.webp').default} alt="cPCI 32ch-DO Pinout" width="60%" />
 </div>
 
 :::caution

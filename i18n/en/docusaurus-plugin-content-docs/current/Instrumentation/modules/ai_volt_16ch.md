@@ -25,9 +25,9 @@ The cPCI 16ch-AI VOLT is a 32-channel single-ended (or 16-channel differential) 
 ---
 
 <div style={{textAlign: 'center'}}>
-  <img src="/WPC_Technical_Center/img/Instrumentation/image_p10_00.webp" alt="cPCI 16ch-AI VOLT Appearance" width="60%" />
+  <img src={require('@site/static/img/instrumentation/cPCI_16ch-AI.webp').default} alt="cPCI 16ch-AI VOLT Appearance" width="60%" />
 </div>
 
 <div style={{textAlign: 'center'}}>
-  <img src="/WPC_Technical_Center/img/Instrumentation/image_p14_00.webp" alt="cPCI 16ch-AI VOLT Pinout" width="60%" />
+  <img src={require('@site/static/img/instrumentation/cPCI_16ch-AI_Pinout.webp').default} alt="cPCI 16ch-AI VOLT Pinout" width="60%" />
 </div>

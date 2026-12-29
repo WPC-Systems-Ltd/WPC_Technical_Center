@@ -25,9 +25,9 @@ The cPCI 8ch-LPCS is an 8-channel programmable current source module card.
 ---
 
 <div style={{textAlign: 'center'}}>
-  <img src="/WPC_Technical_Center/img/Instrumentation/image_p10_00.webp" alt="cPCI 8ch-LPCS Appearance" width="60%" />
+  <img src={require('@site/static/img/instrumentation/cPCI_8ch_LPCS.webp').default} alt="cPCI 8ch-LPCS Appearance" width="60%" />
 </div>
 
 <div style={{textAlign: 'center'}}>
-  <img src="/WPC_Technical_Center/img/Instrumentation/cPCI_8ch-LPCS_Pinout.webp" alt="cPCI 8ch-LPCS Pinout" width="60%" />
+  <img src={require('@site/static/img/instrumentation/cPCI_8ch-LPCS_Pinout.webp').default} alt="cPCI 8ch-LPCS Pinout" width="60%" />
 </div>

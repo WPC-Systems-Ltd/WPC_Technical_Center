@@ -61,7 +61,7 @@ import Link from '@docusaurus/Link';
   <Link to="./Motion/EDriveSRV/intro" className="theme-doc-card gs-card">
     <h2 style={{display: 'flex', alignItems: 'center', gap: '8px'}}><Settings size={24} color="var(--brand-electric-blue)"/> EDriveSRV</h2>
     <p>**Single-axis Servo Motor Integrated Driver**</p>
-    <p>Supports Panasonic A6 series servo motors, up to 48V DC power, max 400400W output power, suitable for high-precision motion control.</p>
+    <p>Supports Panasonic A6 series servo motors, up to 48V DC power, max 400W output power, suitable for high-precision motion control.</p>
   </Link>
   <Link to="./Motion/EMotion/intro" className="theme-doc-card gs-card">
     <h2 style={{display: 'flex', alignItems: 'center', gap: '8px'}}><Cpu size={24} color="var(--brand-electric-blue)"/> Emotion</h2>

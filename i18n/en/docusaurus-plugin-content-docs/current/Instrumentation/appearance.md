@@ -9,7 +9,7 @@ keywords: [Chassis Appearance  Dimensions, instrumentation, control systems, aut
 ---
 
 <div style={{textAlign: 'center'}}>
-  <img src="/WPC_Technical_Center/img/Instrumentation/gStack-RIO_Top_View.webp" alt="gStack-RIO Top View" width="60%" />
+  <img src={require('@site/static/img/instrumentation/gStack-RIO_Top_View.webp').default} alt="gStack-RIO Top View" width="60%" />
 </div>
 
 ## Chassis Dimensions
@@ -17,13 +17,13 @@ keywords: [Chassis Appearance  Dimensions, instrumentation, control systems, aut
 ---
 
 <div style={{textAlign: 'center'}}>
-  <img src="/WPC_Technical_Center/img/Instrumentation/gStack-RIO_Overview.webp" alt="gStack-RIO Overview" width="60%" />
+  <img src={require('@site/static/img/instrumentation/gStack-RIO_Overview.webp').default} alt="gStack-RIO Overview" width="60%" />
 </div>
 
 <div style={{textAlign: 'center'}}>
-  <img src="/WPC_Technical_Center/img/Instrumentation/gStack-RIO_Front_View.webp" alt="gStack-RIO Front View" width="60%" />
+  <img src={require('@site/static/img/instrumentation/gStack-RIO_Front_View.webp').default} alt="gStack-RIO Front View" width="60%" />
 </div>
 
 <div style={{textAlign: 'center'}}>
-  <img src="/WPC_Technical_Center/img/Instrumentation/Controller_Rear_First_View.webp" alt="Controller Rear First View" width="60%" />
+  <img src={require('@site/static/img/instrumentation/Controller_Rear_First_View.webp').default} alt="Controller Rear First View" width="60%" />
 </div>

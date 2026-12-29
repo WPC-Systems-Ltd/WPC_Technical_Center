@@ -15,7 +15,7 @@ The gStack-RIO controller uses a high-performance embedded processor, providing 
 The figure below shows the physical panel configuration and the location of each connection interface of the gStack-RIO controller.
 
 <div style={{textAlign: 'center'}}>
-  <img src="/WPC_Technical_Center/img/Instrumentation/Controller_Interface.webp" alt="Controller Interface" width="60%" />
+  <img src={require('@site/static/img/instrumentation/Controller_Interface.webp').default} alt="Controller Interface" width="60%" />
 </div>
 
 1. Protective earth (PE): Protective grounding terminal.
@@ -61,5 +61,5 @@ The underlying system of gStack-RIO will automatically load a pre-compiled FPGA 
 :::
 
 <div style={{textAlign: 'center'}}>
-  <img src="/WPC_Technical_Center/img/Instrumentation/Software_Architecture.webp" alt="Software Architecture" width="60%" />
+  <img src={require('@site/static/img/instrumentation/Software_Architecture.webp').default} alt="Software Architecture" width="60%" />
 </div>

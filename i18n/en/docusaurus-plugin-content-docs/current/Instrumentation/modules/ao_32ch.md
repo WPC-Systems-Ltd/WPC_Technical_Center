@@ -25,9 +25,9 @@ The cPCI 32ch-AO is an analog I/O card with 32 channels of single-ended +/- 10V 
 ---
 
 <div style={{textAlign: 'center'}}>
-  <img src="/WPC_Technical_Center/img/Instrumentation/image_p10_00.webp" alt="cPCI 32ch-AO Appearance" width="60%" />
+  <img src={require('@site/static/img/instrumentation/cPCI_32ch-AO.webp').default} alt="cPCI 32ch-AO Appearance" width="60%" />
 </div>
 
 <div style={{textAlign: 'center'}}>
-  <img src="/WPC_Technical_Center/img/Instrumentation/cPCI_32ch-AO_Pinout.webp" alt="cPCI 32ch-AO Pinout" width="60%" />
+  <img src={require('@site/static/img/instrumentation/cPCI_32ch-AO_Pinout.webp').default} alt="cPCI 32ch-AO Pinout" width="60%" />
 </div>

@@ -25,9 +25,9 @@ The cPCI 32ch-Relay is a relay card with 32 channels (configurable as Form A or 
 ---
 
 <div style={{textAlign: 'center'}}>
-  <img src="/WPC_Technical_Center/img/Instrumentation/image_p10_00.webp" alt="cPCI 32ch-Relay Appearance" width="60%" />
+  <img src={require('@site/static/img/instrumentation/cPCI_32ch-2W_MUX.webp').default} alt="cPCI 32ch-Relay Appearance" width="60%" />
 </div>
 
 <div style={{textAlign: 'center'}}>
-  <img src="/WPC_Technical_Center/img/Instrumentation/cPCI_32ch-Relay_Pinout.webp" alt="cPCI 32ch-Relay Pinout" width="60%" />
+  <img src={require('@site/static/img/instrumentation/cPCI_32ch-Relay_Pinout.webp').default} alt="cPCI 32ch-Relay Pinout" width="60%" />
 </div>
